@@ -1,0 +1,6 @@
+.venv/
+train.tsv
+__pycache__/
+.DS_Store
+*.joblib
+catboost_info/
